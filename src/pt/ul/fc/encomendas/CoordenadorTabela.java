@@ -4,13 +4,7 @@ package pt.ul.fc.encomendas;
 public class CoordenadorTabela {
 
     public static void calcularIndice() {
-        System.out.println("A calcular índice");
-        // Este ciclo de espera serve para simular uma carga muito grande. Retirar
-        // antes de ir para produção. Sem isso, o programa fica super lento...
-        long fim = System.nanoTime() + 1000 * 5 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
+    System.out.println("A calcular índice");
     }
 
     public static void reservarImposto() {
@@ -39,3 +33,4 @@ public class CoordenadorTabela {
         System.out.println("A rever configuração");
     }
 }
+

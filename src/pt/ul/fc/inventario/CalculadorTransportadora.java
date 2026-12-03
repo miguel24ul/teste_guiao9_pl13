@@ -12,7 +12,7 @@ public class CalculadorTransportadora {
     public static void indexarTabela(long esperaMs) {
         System.out.println("A indexar tabela");
         long fim = System.nanoTime() + esperaMs * 1_000_000L;
-        while (System.nanoTime() < fim) {
+        while (System.nanoTime() > fim) {
             // espera ativa
         }
     }
